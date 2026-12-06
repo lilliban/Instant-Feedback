@@ -1,0 +1,12 @@
+# The website is built from web/ with "npm run build". The result is generated, not edited by hand.
+backend/src/main/resources/static/
+
+# Settings of a local design tool, not part of the project.
+.impeccable/
+mobile/.impeccable/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

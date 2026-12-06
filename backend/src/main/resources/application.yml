@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: instant-feedback
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/instant_feedback}
+    username: ${DB_USER:instant_feedback}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      # Schema is owned by Flyway migrations, Hibernate only validates it.
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+maps:
+  nominatim:
+    base-url: ${NOMINATIM_URL:https://nominatim.openstreetmap.org}
+
+rewards:
+  # One credit per user and company within this time (proposed anti-abuse rule).
+  cooldown-hours: ${REWARD_COOLDOWN_HOURS:24}
