@@ -1,0 +1,240 @@
+{
+  "@@locale": "en",
+  "appTitle": "Instant Feedback",
+  "language": "Language",
+  "searchHint": "Type a company or place name",
+  "allCategories": "All",
+  "noCompanies": "No place found",
+  "addCompany": "Add this place",
+  "companyName": "Company name",
+  "category": "Category",
+  "street": "Street and number",
+  "postalCode": "Postal code",
+  "city": "City",
+  "requiredField": "Required",
+  "mapAttribution": "The address is checked with OpenStreetMap. © OpenStreetMap contributors",
+  "addressNotFound": "This address was not found on the map",
+  "save": "Save",
+  "giveFeedback": "Give feedback",
+  "noFeedback": "Nobody has said anything yet",
+  "overallRating": "Overall rating",
+  "commentLabel": "Comment (optional)",
+  "send": "Submit feedback",
+  "ratingRequired": "Please choose a star rating",
+  "thankYou": "Thank you!",
+  "done": "Back",
+  "loadError": "Something went wrong. Check your connection.",
+  "retry": "Retry",
+  "companyNotFound": "This company does not exist",
+  "stars": "{count} of 5 stars",
+  "@stars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "search": "Search",
+  "browseByCategory": "OR BROWSE BY CATEGORY",
+  "noCompaniesHint": "Check the spelling, or add the place yourself.",
+  "noFeedbackHint": "Be the first to say how it went.",
+  "next": "Next",
+  "skip": "Skip",
+  "stepOf": "{step} of {total}",
+  "@stepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ratingWord1": "Bad.",
+  "ratingWord2": "Poor.",
+  "ratingWord3": "Okay.",
+  "ratingWord4": "Good.",
+  "ratingWord5": "Great!",
+  "ratingQuestion": "How was it?",
+  "starsOnly": "Stars only",
+  "ratingHint": "Drag or tap",
+  "veryBad": "Very bad",
+  "bad": "Bad",
+  "okay": "Okay",
+  "good": "Good",
+  "excellent": "Excellent",
+  "commentTitle": "Do you want to tell us something more?",
+  "reached": "Your feedback reached {name}.",
+  "@reached": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "anonymous": "Anonymous",
+  "ratings": "{count, plural, =1{1 rating} other{{count} ratings}} · most recent first",
+  "@ratings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nearby": "Nearby",
+  "all": "All",
+  "scanTag": "Scan NFC tag",
+  "scanTitle": "Hold your phone near the tag",
+  "scanHint": "The feedback form of the place opens by itself.",
+  "nfcUnavailable": "NFC is not available or is switched off on this device.",
+  "nfcUnknownTag": "This tag does not belong to Instant Feedback.",
+  "cancel": "Cancel",
+  "deleteAccount": "Delete account",
+  "deleteAccountTitle": "Delete your account?",
+  "deleteAccountText": "Your name, email and points are deleted for good. Reviews you already sent stay, without your name.",
+  "deleteForever": "Delete",
+  "accountDeleted": "Your account has been deleted.",
+  "scanCardHint": "Tap your phone on the tag at the counter",
+  "findPlace": "Find a place",
+  "newFeedback": "Give feedback",
+  "places": "{count, plural, =1{1 place} other{{count} places}}",
+  "@places": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noPlacesYet": "No places here yet. Add one from Search.",
+  "noRatingYet": "No ratings yet",
+  "tapToRate": "Tap a star to rate",
+  "allowLocation": "Show my location",
+  "locationDenied": "Location is not available. The map stays where it is.",
+  "rewards": "Rewards",
+  "profile": "Profile",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "createAccount": "Create account",
+  "haveAccount": "I already have an account",
+  "noAccount": "Create a new account",
+  "accountHint": "An account is optional. It is needed to keep your points and to show your name.",
+  "displayName": "Name",
+  "email": "Email",
+  "password": "Password",
+  "passwordTooShort": "At least 8 characters",
+  "wrongLogin": "Wrong email or password",
+  "emailTaken": "This email is already registered",
+  "checkFields": "Please check what you typed",
+  "points": "points",
+  "pointsRule": "10 points per approved feedback, once per place within 24 hours",
+  "demoNotice": "Prototype: points are fictional, have no value and cannot be redeemed.",
+  "map": "Map",
+  "memberSince": "Member since {date}",
+  "@memberSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackLabel": "feedback",
+  "myRewards": "My points",
+  "privacy": "Privacy & data",
+  "privacyText": "Your name and email are stored for your account. Feedback sent while signed in is linked to it to count points. Your name is public only on reviews where you chose to show it; this choice sets the default for new reviews. You can show or hide your name on each sent review in My feedback. Your location is used to sort places and is not saved.",
+  "showName": "Show my name",
+  "nameShown": "New reviews show your name",
+  "nameHidden": "You stay anonymous",
+  "noNewPoints": "No new points: this place already counted recently.",
+  "notApproved": "Your comment did not pass the automatic check, so it is not published and earns no points.",
+  "reviewNameShown": "Name shown",
+  "reviewNameHidden": "Anonymous",
+  "optionalStep": "Optional",
+  "guestPointsHint": "Points of a guest are saved only on this phone. Create an account to keep them safe.",
+  "myFeedback": "My feedback",
+  "noMyFeedback": "You have not sent any feedback yet",
+  "noMyFeedbackHint": "Feedback you send appears here.",
+  "historyOnPhone": "Without an account this history is saved only on this phone.",
+  "nameOnThis": "Your name is shown. Tap to hide it.",
+  "anonymousOnThis": "Anonymous. Tap to show your name.",
+  "statusRejected": "Not published: did not pass the automatic check",
+  "statusUnderReview": "Hidden: reported by other users, under review",
+  "pointsOnThis": "+{points} points",
+  "@pointsOnThis": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "report": "Report",
+  "reportTitle": "Why do you report this review?",
+  "reportSpam": "Spam or advertising",
+  "reportOffensive": "Offensive or abusive",
+  "reportFalse": "False or not about this place",
+  "reportOther": "Other reason",
+  "reportThanks": "Thank you. Your report was received.",
+  "reportOwn": "You cannot report your own review.",
+  "welcomeTitle": "Tell places how it went",
+  "welcomeTagline": "Review places. Be yourself.",
+  "getStarted": "Get started",
+  "continueAsGuest": "Continue without account",
+  "welcomeBack": "Welcome back",
+  "reviewsTab": "Reviews",
+  "voiceTab": "Voice",
+  "saveReview": "Save",
+  "savedReview": "Saved",
+  "savedReviews": "Saved reviews",
+  "noSavedReviews": "Nothing saved yet",
+  "noSavedReviewsHint": "Tap Save on a review to find it here.",
+  "mapYou": "You are here",
+  "nameVisible": "Name shown on this review",
+  "nameNotVisible": "Anonymous review",
+  "profileSignedOut": "Sign in or create an account to keep your points and show your name.",
+  "commentOptional": "Optional.",
+  "voiceBrief": "Tell us briefly. Up to 30 seconds.",
+  "giveVoice": "Give voice feedback",
+  "skipAndSend": "Skip and send",
+  "preferType": "Prefer to type?",
+  "speakTitle": "Tell us how it went.",
+  "tapToTalk": "Tap to talk",
+  "tapToStop": "Tap to stop",
+  "voiceBecomesText": "Your voice becomes text. The audio is deleted right after.",
+  "checkWords": "Check your words.",
+  "checkWordsHint": "Is this what you said? Change anything we got wrong.",
+  "writeTitle": "Write your comment.",
+  "writeHint": "Optional. Up to 500 characters.",
+  "transcriptHint": "Type your comment here.",
+  "recordAgain": "Record again",
+  "companyReadsText": "The company reads this text, never the recording. The audio is deleted right after it becomes text.",
+  "sendIt": "Send it",
+  "micDenied": "We cannot use the microphone. Allow it in the phone settings, or type your comment.",
+  "transcribing": "Turning your voice into text…",
+  "transcriptionError": "That did not work. Please record again or type your comment.",
+  "nothingHeard": "We did not hear anything. Please record again or type your comment.",
+  "alreadySent": "You already gave feedback to this place. You can do it again after 24 hours.",
+  "fromVoice": "Spoken",
+  "noVoice": "No voice feedback yet",
+  "noVoiceHint": "Spoken comments appear here as text.",
+  "voiceCount": "{count, plural, =1{1 spoken comment} other{{count} spoken comments}} · most recent first",
+  "@voiceCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "youEarned": "YOU EARNED",
+  "pointsWord": "points",
+  "pointsTotal": "{count} total",
+  "backToHome": "Back to home",
+  "seeProfile": "See my profile",
+  "keepPoints": "Create an account to keep your points",
+  "@pointsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
