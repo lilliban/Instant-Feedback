@@ -1,0 +1,2 @@
+# Fictional accounts for the local test database only.
+web.tester@example.test / local-web-test-1
