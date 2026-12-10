@@ -1,6 +1,13 @@
 spring:
   application:
     name: instant-feedback
+  servlet:
+    multipart:
+      # A voice message of 30 seconds is well below this. The threshold equals the
+      # maximum, so an upload stays in memory and is never written to disk.
+      max-file-size: 2MB
+      max-request-size: 2MB
+      file-size-threshold: 2MB
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/instant_feedback}
     username: ${DB_USER:instant_feedback}
@@ -20,3 +27,16 @@ maps:
 rewards:
   # One credit per user and company within this time (proposed anti-abuse rule).
   cooldown-hours: ${REWARD_COOLDOWN_HOURS:24}
+
+voice:
+  # "whisper" calls the local Whisper container, "fake" returns a fixed sentence.
+  provider: ${VOICE_PROVIDER:whisper}
+  whisper:
+    base-url: ${WHISPER_URL:http://127.0.0.1:9000}
+
+rate-limit:
+  # Switch off only to fill a local database with the scripts in tools/.
+  enabled: ${RATE_LIMIT_ENABLED:true}
+  # Per client and minute. Proposed values.
+  writes-per-minute: 30
+  sensitive-per-minute: 10
