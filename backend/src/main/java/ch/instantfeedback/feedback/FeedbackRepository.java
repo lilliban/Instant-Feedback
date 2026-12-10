@@ -1,6 +1,7 @@
 package ch.instantfeedback.feedback;
 
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 
 import java.time.Instant;
@@ -41,6 +42,11 @@ public interface FeedbackRepository extends JpaRepository<Feedback, UUID> {
     Optional<Feedback> findByClaimTokenHash(String claimTokenHash);
 
     int countByUserId(UUID userId);
+
+    /** Takes the account and the name off all reviews of a user. */
+    @Modifying
+    @Query("update Feedback f set f.userId = null, f.authorName = null where f.userId = :userId")
+    void anonymize(UUID userId);
 
     List<Feedback> findByUserIdOrderByCreatedAtDesc(UUID userId);
 }

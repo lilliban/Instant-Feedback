@@ -5,6 +5,7 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -62,6 +63,13 @@ public class AccountController {
     public void preferences(@RequestHeader(value = "Authorization", required = false) String authorization,
                             @RequestBody Preferences preferences) {
         service.setShowName(service.requireUser(authorization), preferences.showName());
+    }
+
+    /** CONSUMER only: a user can delete only their own account. */
+    @DeleteMapping
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void delete(@RequestHeader(value = "Authorization", required = false) String authorization) {
+        service.delete(service.requireUser(authorization));
     }
 
     @PostMapping("/logout")

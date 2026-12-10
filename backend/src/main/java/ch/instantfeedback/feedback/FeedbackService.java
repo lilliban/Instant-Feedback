@@ -1,9 +1,11 @@
 package ch.instantfeedback.feedback;
 
+import ch.instantfeedback.account.AccountDeleted;
 import ch.instantfeedback.companies.CatalogService;
 import ch.instantfeedback.companies.CompanyResponse;
 import ch.instantfeedback.companies.CompanyService;
 import ch.instantfeedback.companies.QuestionResponse;
+import org.springframework.context.event.EventListener;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -207,6 +209,12 @@ public class FeedbackService {
     }
 
     /** Number of feedback entries of an account. */
+    /** Runs inside the transaction that deletes the account. */
+    @EventListener
+    public void forget(AccountDeleted event) {
+        repository.anonymize(event.userId());
+    }
+
     public int countByUser(UUID userId) {
         return repository.countByUserId(userId);
     }

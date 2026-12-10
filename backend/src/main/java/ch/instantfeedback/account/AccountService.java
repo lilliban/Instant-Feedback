@@ -1,5 +1,6 @@
 package ch.instantfeedback.account;
 
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -22,10 +23,14 @@ public class AccountService {
 
     private final RefreshTokenRepository refreshTokens;
 
+    private final ApplicationEventPublisher events;
+
     public record Tokens(String token, String refreshToken) {
     }
 
-    public AccountService(UserRepository users, SessionRepository sessions, RefreshTokenRepository refreshTokens) {
+    public AccountService(UserRepository users, SessionRepository sessions, RefreshTokenRepository refreshTokens,
+                          ApplicationEventPublisher events) {
+        this.events = events;
         this.refreshTokens = refreshTokens;
         this.users = users;
         this.sessions = sessions;
@@ -77,6 +82,16 @@ public class AccountService {
         if (authorization != null) {
             sessions.deleteById(Secrets.hashToken(token(authorization)));
         }
+    }
+
+    /**
+     * Removes the account for good. The database deletes its sessions and points
+     * with it, the reviews stay without an author.
+     */
+    @Transactional
+    public void delete(UUID id) {
+        events.publishEvent(new AccountDeleted(id));
+        users.deleteById(id);
     }
 
     /** The user of the request. Answers 401 without a valid token. */
