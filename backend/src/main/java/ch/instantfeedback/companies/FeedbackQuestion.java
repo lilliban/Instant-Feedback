@@ -16,6 +16,8 @@ public class FeedbackQuestion {
     private String category;
     private int position;
     private String text;
+    @Column(name = "text_de")
+    private String textDe;
     @Column(name = "is_active")
     private boolean active;
 
@@ -24,4 +26,5 @@ public class FeedbackQuestion {
 
     public UUID getId() { return id; }
     public String getText() { return text; }
+    public String getTextDe() { return textDe; }
 }

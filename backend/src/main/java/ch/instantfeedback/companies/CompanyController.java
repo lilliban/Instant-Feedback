@@ -7,6 +7,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
@@ -47,13 +48,16 @@ public class CompanyController {
     }
 
     @GetMapping("/companies/{id}/questions")
-    public List<QuestionResponse> questions(@PathVariable UUID id) {
+    public List<QuestionResponse> questions(
+            @PathVariable UUID id,
+            @RequestHeader(value = "Accept-Language", required = false) String language) {
         // get() answers 404 for an unknown company.
-        return catalog.questionsFor(service.get(id).category());
+        return catalog.questionsFor(service.get(id).category(), language);
     }
 
     @GetMapping("/categories")
-    public List<CategoryResponse> categories() {
-        return catalog.categories();
+    public List<CategoryResponse> categories(
+            @RequestHeader(value = "Accept-Language", required = false) String language) {
+        return catalog.categories(language);
     }
 }
